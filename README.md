@@ -157,8 +157,6 @@ If you run the bulk seed file, sample admin users include:
 
 ```text
 Purvish
-Swapnil
-Nyasa
 Password: Test@123
 ```
 
